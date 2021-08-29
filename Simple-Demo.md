@@ -36,7 +36,7 @@ Ajax Form
     {!!  GoogleReCaptchaV3::renderField('contact_us_ajax_id','contact_us_action') !!}
     <button id="test">Submit</button>
 </form>
-</div>
+
 </body>
 
 <script>
